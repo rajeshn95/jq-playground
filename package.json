@@ -16,7 +16,7 @@
     "jmespath": "^0.16.0",
     "jq-wasm": "^1.1.0-jq-1.7.1",
     "lucide-react": "^0.483.0",
-    "next": "15.2.4",
+    "next": "15.2.8",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "tailwind-merge": "^3.0.2",
